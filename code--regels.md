@@ -1,13 +1,12 @@
 # code regels voor de oba campaign styletile
-[code guide source](https://codeguide.co)
 
 ## HTML
-• Gebruik geen hoofdletters voor tags.
-• Gebruik zachte tabbladen met twee spaties.
-• Geneste elementen twee spaties.
-• dubbele aanhalingstekens op attributen.
-• Voeg geen schuine streep toe aan zelfsluitende elementen.
-• Optionele afsluitende tags (bijv. </li> of </body>).
+* Gebruik geen hoofdletters voor tags.
+* Gebruik zachte tabbladen met twee spaties.
+* Geneste elementen twee spaties.
+* dubbele aanhalingstekens op attributen.
+* Voeg geen schuine streep toe aan zelfsluitende elementen.
+* Optionele afsluitende tags `(</li> of </body>).`
 
 ### HTML5-documenttype
 standaardmodus aan het begin van elke HTML-pagina.
@@ -26,21 +25,21 @@ expliciete tekencodering aan geven. Voor het vermijden van karakterentiteiten in
 Volgens de HTML5-specificatie is het meestal niet nodig om een type op te geven wanneer CSS- en JavaScript-bestanden worden opgenomen als tekst/css en tekst/javascript hun respectievelijke standaardwaarden zijn.
 
 ### HTML5-specificatie-links
-• Link gebruiken
-• Stijl gebruiken
-• Script gebruiken
+* Link gebruiken
+* Stijl gebruiken
+* Script gebruiken
 
 ### Praktisch boven zuiverheid
 Gebruik waar mogelijk de minste hoeveelheid markeringen met zo min mogelijk ingewikkeldheden.
 
 ### Attribuutvolgorde
 HTML-attributen moeten in deze specifieke volgorde komen om de code gemakkelijker te kunnen lezen.
-•	klas
-• id, naam
-•	gegevens-*
-• src, voor, type, href, waarde
-• titel, alt
-• rol, aria-*
+* klas
+* id, naam
+* gegevens-*
+* src, voor, type, href, waarde
+* titel, alt
+* rol, aria-*
 
 Klassen zorgen voor geweldige herbruikbare componentenId's zijn specifieker en moeten spaarzaam worden gebruikt (bijvoorbeeld voor bladwijzers op de pagina), zodat ze op de tweede plaats komen.
 
@@ -50,3 +49,4 @@ Een boolean attribuut is een attribuut dat geen gedeclareerde waarde nodig heeft
 ### Markup verminderen
 Vermijd waar mogelijk overbodige bovenliggende elementen bij het schrijven van HTML. Vaak vereist dit iteratie en refactoring, maar levert het minder HTML op.
 
+[code guide source](https://codeguide.co)
